@@ -1,0 +1,54 @@
+name: Update harga emas
+
+on:
+  workflow_dispatch:        # tombol "Run workflow" untuk jalankan manual
+  schedule:
+    - cron: "17 3 * * *"    # 10.17 WIB (cron GitHub memakai UTC)
+    - cron: "17 7 * * *"    # 14.17 WIB
+
+permissions:
+  contents: write           # supaya bisa commit harga.json
+
+concurrency:
+  group: update-harga
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Pasang Playwright
+        run: |
+          pip install playwright==1.63.0
+          playwright install --with-deps chromium
+
+      - name: Ambil harga
+        run: python ambil_harga.py
+
+      - name: Simpan harga.json ke repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add harga.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan"
+          else
+            git commit -m "Update harga emas"
+            git push
+          fi
+
+      - name: Unggah teks halaman yang gagal dibaca
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: debug
+          path: debug/
+          if-no-files-found: ignore
+          retention-days: 7
