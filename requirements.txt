@@ -1,0 +1,4 @@
+requirements.txt
+Update emas
+requests
+beautifulsoup4
