@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-29T12:06:00+07:00",
+  "diperbarui": "2026-12-29T15:17:52+07:00",
   "satuan": "IDR per gram (pecahan 1 gram)",
   "gagal": [
     "logammulia",
@@ -13,70 +13,70 @@
       "buyback": 2160000,
       "sumber": "https://galeri24.co.id/harga-emas",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "galeri24": {
       "jual": 2318000,
       "buyback": 2184000,
       "sumber": "https://galeri24.co.id/harga-emas",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "lotus_archi": {
-      "jual": 2276000,
-      "buyback": 2145000,
+      "jual": 2260000,
+      "buyback": 2140000,
       "sumber": "https://lotusarchi.com/",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "lotus_archi_galeri24": {
       "jual": 2333000,
       "buyback": 2160000,
       "sumber": "https://galeri24.co.id/harga-emas",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "pegadaian_antam": {
       "jual": 2461000,
       "buyback": null,
       "sumber": "https://pegadaian.co.id/harga-emas",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "pegadaian_galeri24": {
       "jual": 2318000,
       "buyback": null,
       "sumber": "https://pegadaian.co.id/harga-emas",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "pegadaian_tabungan": {
       "jual": 2240000,
       "buyback": 2172000,
       "sumber": "https://pegadaian.co.id/harga-emas",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "pegadaian_ubs": {
       "jual": 2341000,
       "buyback": null,
       "sumber": "https://pegadaian.co.id/harga-emas",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "ubs": {
       "jual": 2341000,
       "buyback": 2160000,
       "sumber": "https://galeri24.co.id/harga-emas",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     },
     "waris_sampoerna": {
       "jual": 2343000,
       "buyback": 2225000,
       "sumber": "https://sampoernagold.com/product-detail/waris-sampoerna-1-gr",
       "status": "baru",
-      "diambil": "2026-12-29T12:06:00+07:00"
+      "diambil": "2026-12-29T15:17:52+07:00"
     }
   }
 }
